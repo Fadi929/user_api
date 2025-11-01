@@ -5,6 +5,24 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "express": "^4.18.2"
-  }
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mongoose": "^8.19.2"
+  },
+  "version": "1.0.0",
+  "description": "This live practical session focuses on planning and documenting a **secure user registration feature**. You’ll define a Mongoose schema with validations, plan how password hashing will work using `bcrypt`, and prepare to test the `/register` API using **Bruno**.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ymadhumohanreddy/Databases-for-FSD-Modifying-data-through-API-using-API-client-Practice-assignment-3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ymadhumohanreddy/Databases-for-FSD-Modifying-data-through-API-using-API-client-Practice-assignment-3/issues"
+  },
+  "homepage": "https://github.com/ymadhumohanreddy/Databases-for-FSD-Modifying-data-through-API-using-API-client-Practice-assignment-3#readme"
 }
